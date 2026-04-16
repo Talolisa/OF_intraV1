@@ -1,0 +1,25 @@
+{
+  "validCredentials": {
+    "email": "admin@zenity.com",
+    "password": "Admin@123456",
+    "deviceInfo" : "Mozilla/5.0 Windows NT 10.0",
+  },
+
+  "emptyCredentials": {
+    "email": "",
+    "password": "",
+    "deviceInfo" : "Mozilla/5.0 Windows NT 10.0"
+  },
+
+  "emptyEmail": {
+    "email": "",
+    "password": "Admin@123",
+    "deviceInfo" : "Mozilla/5.0 Windows NT 10.0"
+  },
+
+  "emptyPassword": {
+    "email": "admin@example.com",
+    "password": "",
+    "deviceInfo" : "Mozilla/5.0 Windows NT 10.0"
+  }
+}
