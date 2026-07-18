@@ -11,7 +11,7 @@ function fn () {
 
     };
     var loginExec = karate.callSingle(
-        "classpath:authentification/01-login.feature",
+        "classpath:authentification/01-login-admin.feature",
         { baseUrl: config.baseUrl, timeout: config.timeout }
 
     );

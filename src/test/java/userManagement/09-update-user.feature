@@ -2,7 +2,7 @@ Feature: User management - update a user
 
   Background:
     * url baseUrl
-    * def auth = call read('classpath:authentification/01-login.feature')
+    * def auth = call read('classpath:authentification/01-login-admin.feature')
     * def accessToken = auth.accessToken
     * def creator = call read('classpath:authentification/02-register.feature')
     * def userId = creator.createdUserId

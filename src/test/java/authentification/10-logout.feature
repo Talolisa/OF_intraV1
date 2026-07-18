@@ -3,7 +3,7 @@ Feature: Authentification - logout
   Background:
     * url baseUrl
     # On ne compte pas sur le config, on crée un login tout neuf ICI
-    * def loginResult = call read('01-login.feature')
+    * def loginResult = call read('01-login-admin.feature')
     * def freshAccessToken = loginResult.accessToken
     * def freshRefreshToken = loginResult.refreshToken
 

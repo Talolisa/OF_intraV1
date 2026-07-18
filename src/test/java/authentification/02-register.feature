@@ -7,7 +7,7 @@ Feature: Authentification - register an account
     * def userData =  read('classpath:data/user.json')
       # je genere une donnée unique
     * def now = java.lang.System.currentTimeMillis()
-    * def uniqueEmail = 'test_' + now + '@yopmail.com'
+    * def uniqueEmail = 'collaborateur_' + now + '@gmail.com'
      # je remplace l'email du json en mémoire par l'unique
     * set userData.email = uniqueEmail
 
